@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What Cogniquaint repositories are and why they exist.">
+  <title>What & Why · Cogniquaint Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="index.html">COGNIQUAINT · DEV</a><div class="links"><a aria-current="page" href="index.html">What & Why</a><a href="where-who.html">Where & Who</a><a href="getting-started.html">Getting Started</a></div></nav></header>
+  <main class="wrap">
+    <div class="eyebrow">Developer guide</div>
+    <h1>One clear map of the Cogniquaint codebase.</h1>
+    <p class="lead">Cogniquaint repositories are organized by product responsibility. Each repository has one job, a production branch, a staging path, and a traceable release history.</p>
+    <div class="grid">
+      <article class="card"><h2>ERP</h2><p>The product family built on Frappe and ERPNext: framework, core ERP, HR, compliance, payments, integrations, branding, automation and communication apps.</p></article>
+      <article class="card"><h2>AI</h2><p>The AI server provides model-facing services. AI tools contain workflows, agents and utilities that connect AI capabilities to business operations.</p></article>
+      <article class="card"><h2>Platform</h2><p><code>cqinfra</code> defines cloud infrastructure and product manifests. <code>cq-docker</code> builds reproducible images from approved application sources.</p></article>
+    </div>
+    <section class="section"><h2>Why this structure?</h2><div class="grid">
+      <article class="card"><h2>Simple ownership</h2><p>A repository represents a clear component, so changes can be reviewed and released without mixing unrelated products.</p></article>
+      <article class="card"><h2>Safe releases</h2><p><code>main</code> represents production. <code>staging</code> is used for release candidates. Product versions are identified with tags.</p></article>
+      <article class="card"><h2>Repeatable delivery</h2><p>The manifest, container build and infrastructure code record exactly which application versions become a running Cogniquaint product.</p></article>
+    </div></section>
+    <div class="note"><strong>Source of truth:</strong> current development starts from <code>2026_Dev/</code>. The archived <code>zz_Backup_DND</code> tree is reference-only.</div>
+  </main>
+  <footer><div class="wrap">Cogniquaint developer guide · Keep production deliberate and staging testable.</div></footer>
+</body>
+</html>

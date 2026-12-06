@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start working with Cogniquaint repositories.">
+  <title>Getting Started · Cogniquaint Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="index.html">COGNIQUAINT · DEV</a><div class="links"><a href="index.html">What & Why</a><a href="where-who.html">Where & Who</a><a aria-current="page" href="getting-started.html">Getting Started</a></div></nav></header>
+  <main class="wrap">
+    <div class="eyebrow">Getting started</div>
+    <h1>Choose the product, then choose the repository.</h1>
+    <p class="lead">Clone only the repository required for your task. Use the GitHub organization for shared code and the 2026 development folder for local work.</p>
+    <div class="steps">
+      <div class="step"><strong>1. Start with the task.</strong>Decide whether the change belongs to ERP, AI, containers or infrastructure.</div>
+      <div class="step"><strong>2. Open the matching repository.</strong>Use the list below. Do not develop from archived or legacy folders.</div>
+      <div class="step"><strong>3. Confirm the branch.</strong>Use <code>main</code> for the production baseline and <code>staging</code> for an approved release candidate.</div>
+      <div class="step"><strong>4. Read the local README.</strong>Follow the repository-specific setup, tests and release notes before changing code.</div>
+    </div>
+    <section class="section"><h2>Platform and AI</h2><div class="repo-grid">
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cqinfra"><span>cqinfra</span><small>Cloud infrastructure and manifests</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-docker"><span>cq-docker</span><small>Container builds</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-ai-server"><span>cq-ai-server</span><small>AI services</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-ai-tools"><span>cq-ai-tools</span><small>AI workflows and tools</small></a>
+    </div></section>
+    <section class="section"><h2>ERP foundation</h2><div class="repo-grid">
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-framework"><span>cq-erp-framework</span><small>Frappe framework fork</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-core"><span>cq-erp-core</span><small>ERPNext core fork</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-hr"><span>cq-erp-hr</span><small>HR and payroll</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-payments"><span>cq-erp-payments</span><small>Payments</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-india-payroll"><span>cq-erp-india-payroll</span><small>India payroll</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-india-compliance"><span>cq-erp-india-compliance</span><small>India compliance</small></a>
+    </div></section>
+    <section class="section"><h2>Cogniquaint ERP applications</h2><div class="repo-grid">
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-customizations"><span>cq-erp-customizations</span><small>Product customizations</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-branding"><span>cq-erp-branding</span><small>Branding and overlays</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-gate"><span>cq-erp-gate</span><small>Gate module</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-integrations"><span>cq-erp-integrations</span><small>Business integrations</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-migration"><span>cq-erp-migration</span><small>Migration tooling</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-automation"><span>cq-erp-automation</span><small>Demo and process automation</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-mcp"><span>cq-erp-mcp</span><small>Tenant-aware ERP MCP</small></a>
+    </div></section>
+    <section class="section"><h2>ERP communication</h2><div class="repo-grid">
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp"><span>cq-erp-whatsapp</span><small>WhatsApp integration</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp-chat"><span>cq-erp-whatsapp-chat</span><small>WhatsApp chat</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp-chatbot"><span>cq-erp-whatsapp-chatbot</span><small>WhatsApp chatbot</small></a>
+    </div></section>
+    <div class="note"><strong>Legacy:</strong> <code>cqhrapp</code> is retained only for historical comparison. New HR work belongs in <code>cq-erp-hr</code> or the appropriate Cogniquaint customization repository.</div>
+  </main>
+  <footer><div class="wrap">Cogniquaint developer guide · Repository links may require organization access.</div></footer>
+</body>
+</html>

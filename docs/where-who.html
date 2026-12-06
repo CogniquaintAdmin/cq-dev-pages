@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Where Cogniquaint code lives and who owns each product area.">
+  <title>Where & Who · Cogniquaint Development</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><nav class="wrap"><a class="brand" href="index.html">COGNIQUAINT · DEV</a><div class="links"><a href="index.html">What & Why</a><a aria-current="page" href="where-who.html">Where & Who</a><a href="getting-started.html">Getting Started</a></div></nav></header>
+  <main class="wrap">
+    <div class="eyebrow">Where & who</div>
+    <h1>Shared on GitHub. Developed from one clean workspace.</h1>
+    <p class="lead">The GitHub organization is the shared source of truth. Local development belongs in the 2026 workspace, while the backup tree remains reference-only.</p>
+    <div class="grid">
+      <article class="card"><h2>GitHub</h2><p>All shared repositories live under <a href="https://github.com/CogniquaintAdmin">CogniquaintAdmin</a>. Production history, reviews and release tags belong there.</p></article>
+      <article class="card"><h2>Local development</h2><p>Use <code>2026_Dev/</code>. Each repository is a separate checkout connected to its matching GitHub repository.</p></article>
+      <article class="card"><h2>Archive</h2><p><code>zz_Backup_DND/</code> contains retired material. It is available for recovery but must not be used for current development or deployment.</p></article>
+    </div>
+    <section class="section"><h2>Who owns what?</h2><div class="grid">
+      <article class="card"><h2>ERP product team</h2><p>Owns Cogniquaint ERP applications, product customizations, business integrations, migration and automation.</p></article>
+      <article class="card"><h2>AI product team</h2><p>Owns AI server capabilities, model integrations, agents, business-event extraction and AI tools.</p></article>
+      <article class="card"><h2>Platform team</h2><p>Owns infrastructure, container builds, release manifests, cloud security, backups and deployment reliability.</p></article>
+    </div></section>
+    <section class="section"><h2>Repository ownership map</h2><div class="repo-grid">
+      <div class="repo"><span>cqinfra</span><small>Platform · infrastructure</small></div>
+      <div class="repo"><span>cq-docker</span><small>Platform · container builds</small></div>
+      <div class="repo"><span>cq-ai-server</span><small>AI · services</small></div>
+      <div class="repo"><span>cq-ai-tools</span><small>AI · tools and workflows</small></div>
+      <div class="repo"><span>cq-erp-framework / core / hr</span><small>ERP · upstream foundations</small></div>
+      <div class="repo"><span>cq-erp-customizations / branding</span><small>ERP · product layer</small></div>
+      <div class="repo"><span>cq-erp-integrations / mcp</span><small>ERP · connections and access</small></div>
+      <div class="repo"><span>cq-erp-migration / automation</span><small>ERP · delivery tools</small></div>
+    </div></section>
+    <div class="note"><strong>Practical rule:</strong> ownership follows the product responsibility, but every production change must still be reviewed and traceable in GitHub.</div>
+  </main>
+  <footer><div class="wrap">Cogniquaint developer guide · GitHub is shared; 2026_Dev is active; BackupDND is retired.</div></footer>
+</body>
+</html>
