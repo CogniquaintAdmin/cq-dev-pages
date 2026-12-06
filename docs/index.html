@@ -16,14 +16,13 @@
     <div class="grid">
       <article class="card"><h2>ERP</h2><p>The Cogniquaint business platform: core ERP, HR, compliance, payments, integrations, branding, automation and communication apps.</p></article>
       <article class="card"><h2>AI</h2><p>The AI server provides model-facing services. AI tools contain workflows, agents and utilities that connect AI capabilities to business operations.</p></article>
-      <article class="card"><h2>Platform</h2><p><code>cqinfra</code> defines cloud infrastructure and product manifests. <code>cq-docker</code> builds reproducible images from approved application sources.</p></article>
+      <article class="card"><h2>Platform</h2><p><code>cq-platform-infra</code> defines cloud infrastructure and product manifests. <code>cq-platform-image</code> builds reproducible images from approved application sources.</p></article>
     </div>
     <section class="section"><h2>Why this structure?</h2><div class="grid">
       <article class="card"><h2>Simple ownership</h2><p>A repository represents a clear component, so changes can be reviewed and released without mixing unrelated products.</p></article>
       <article class="card"><h2>Safe releases</h2><p><code>main</code> represents production. <code>staging</code> is used for release candidates. Product versions are identified with tags.</p></article>
       <article class="card"><h2>Repeatable delivery</h2><p>The manifest, container build and infrastructure code record exactly which application versions become a running Cogniquaint product.</p></article>
     </div></section>
-    <div class="note"><strong>Source of truth:</strong> current development starts from <code>2026_Dev/</code>. The archived <code>zz_Backup_DND</code> tree is reference-only.</div>
   </main>
   <footer><div class="wrap">Cogniquaint developer guide · Keep production deliberate and staging testable.</div></footer>
 </body>

@@ -12,16 +12,16 @@
   <main class="wrap">
     <div class="eyebrow">Getting started</div>
     <h1>Choose the product, then choose the repository.</h1>
-    <p class="lead">Clone only the repository required for your task. Use the GitHub organization for shared code and the 2026 development folder for local work.</p>
+    <p class="lead">Clone only the repository required for your task. The GitHub organization is the shared source for current code, reviews and releases.</p>
     <div class="steps">
       <div class="step"><strong>1. Start with the task.</strong>Decide whether the change belongs to ERP, AI, containers or infrastructure.</div>
-      <div class="step"><strong>2. Open the matching repository.</strong>Use the list below. Do not develop from archived or legacy folders.</div>
+      <div class="step"><strong>2. Open the matching repository.</strong>Use the list below and confirm that the repository owns the responsibility you are changing.</div>
       <div class="step"><strong>3. Confirm the branch.</strong>Use <code>main</code> for the production baseline and <code>staging</code> for an approved release candidate.</div>
       <div class="step"><strong>4. Read the local README.</strong>Follow the repository-specific setup, tests and release notes before changing code.</div>
     </div>
     <section class="section"><h2>Platform and AI</h2><div class="repo-grid">
-      <a class="repo" href="https://github.com/CogniquaintAdmin/cqinfra"><span>cqinfra</span><small>Cloud infrastructure and manifests</small></a>
-      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-docker"><span>cq-docker</span><small>Container builds</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-platform-infra"><span>cq-platform-infra</span><small>Cloud infrastructure and manifests</small></a>
+      <a class="repo" href="https://github.com/CogniquaintAdmin/cq-platform-image"><span>cq-platform-image</span><small>Container builds</small></a>
       <a class="repo" href="https://github.com/CogniquaintAdmin/cq-ai-server"><span>cq-ai-server</span><small>AI services</small></a>
       <a class="repo" href="https://github.com/CogniquaintAdmin/cq-ai-tools"><span>cq-ai-tools</span><small>AI workflows and tools</small></a>
     </div></section>
@@ -46,6 +46,11 @@
       <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp"><span>cq-erp-whatsapp</span><small>WhatsApp integration</small></a>
       <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp-chat"><span>cq-erp-whatsapp-chat</span><small>WhatsApp chat</small></a>
       <a class="repo" href="https://github.com/CogniquaintAdmin/cq-erp-whatsapp-chatbot"><span>cq-erp-whatsapp-chatbot</span><small>WhatsApp chatbot</small></a>
+    </div></section>
+    <section class="section"><h2>Team quick starts</h2><div class="grid">
+      <article class="card"><h2>ERP team</h2><ol><li>Choose the ERP application that owns the change.</li><li>Start from its current <code>main</code> baseline.</li><li>Test the change with the complete ERP application set.</li><li>Use <code>staging</code> for a release candidate.</li></ol></article>
+      <article class="card"><h2>AI team</h2><ol><li>Use <code>cq-ai-server</code> for model services.</li><li>Use <code>cq-ai-tools</code> for agents and workflows.</li><li>Keep service contracts and credentials separate.</li><li>Validate the ERP integration before release.</li></ol></article>
+      <article class="card"><h2>Platform team</h2><ol><li>Use <code>cq-platform-infra</code> for cloud changes.</li><li>Use <code>cq-platform-image</code> for image builds.</li><li>Review plans and build evidence before approval.</li><li>Release only pinned, tested commits.</li></ol></article>
     </div></section>
     <div class="note"><strong>Legacy:</strong> <code>cqhrapp</code> is retained only for historical comparison. New HR work belongs in <code>cq-erp-hr</code> or the appropriate Cogniquaint customization repository.</div>
   </main>
